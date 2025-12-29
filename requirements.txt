@@ -1,0 +1,22 @@
+# Dependencias do projeto de transcricao
+# Observacao: openai-whisper do PyPI falhou em Python 3.13, usando git repo
+# Para ambientes estaveis Python <=3.12 poderia usar: openai-whisper==20231117
+# Instale ffmpeg binario separadamente (Chocolatey ou download manual)
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+# PyTorch CPU
+torch==2.8.0
+# Whisper diretamente do GitHub (commit fixo para reprodutibilidade)
+openai-whisper @ git+https://github.com/openai/whisper.git@c0d2f624c09dc18e709e37c2ad90c039a4eb72a2
+# Demais libs
+ffmpeg-python>=0.2.0,<0.3.0
+tqdm>=4.66.0,<5
+openai>=1.40.0,<2
+python-dotenv>=1.0.0,<2
+
+# Dependencias para gerador multilingue
+gtts>=2.5.0,<3        # Google Text-to-Speech
+requests>=2.31.0,<3   # Para API de tradução
+
+# Download de videos
+yt-dlp
