@@ -1,22 +1,11 @@
 
-=== Início: 2025-12-23T09:04:17.876970 ===
+=== Início: 2025-12-30T08:53:12.065461 ===
 ffmpeg: C:\ProgramData\chocolatey\bin\ffmpeg.EXE
 Dispositivo: cpu
 Modelo 'large' carregado.
 
-Processando: COMPARTILHEM!🫶. E sobre …😅. Créditos- Perfil Vinicius Milhomem#Homem #homens #relacionamento #.mp4
-Sucesso: COMPARTILHEM!🫶. E sobre …😅. Créditos- Perfil Vinicius Milhomem#Homem #homens #relacionamento #.txt
+Processando: Nutricionistas, quais são as coisas mais inusitadas que vocês já ouviram no consultório？ #historias.mp4
+Sucesso: Nutricionistas, quais são as coisas mais inusitadas que vocês já ouviram no consultório？ #historias.txt
 
 Resumo: 1 transcrições com sucesso, 0 falhas.
-=== Fim: 2025-12-23T09:07:02.043469 ===
-
-=== Início: 2025-12-29T08:33:59.418738 ===
-ffmpeg: C:\ProgramData\chocolatey\bin\ffmpeg.EXE
-Dispositivo: cpu
-Modelo 'large' carregado.
-
-Processando: Glitter Trap…..mp4
-Sucesso: Glitter Trap…..txt
-
-Resumo: 1 transcrições com sucesso, 0 falhas.
-=== Fim: 2025-12-29T08:43:39.872030 ===
+=== Fim: 2025-12-30T08:55:48.389478 ===
